@@ -4,17 +4,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
     <title>Almacén Don Pedro - Catálogo</title>
-    <link rel="stylesheet" href="styles.css?v=7">
+    <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
     <header>
-        <div class="header-top">
-            <a href="#" class="logo-link" aria-label="Almacén Don Pedro">
-                <img src="art/LOGO.jpg" alt="Almacén Don Pedro" class="site-logo">
-            </a>
+        <!-- Logo Sercotec visible solo en computador (arriba a la izquierda) -->
+        <div class="sercotec-desktop">
+            <img src="art/LOGOSER.jpg" alt="Proyecto apoyado por SERCOTEC" class="sercotec-logo-top">
         </div>
-        <div class="search-container">
-            <input type="search" id="searchInput" placeholder="Buscar entre 157 artículos..." aria-label="Buscar producto">
+
+        <div class="header-center">
+            <div class="header-top">
+                <a href="#" class="logo-link" aria-label="Almacén Don Pedro">
+                    <img src="art/LOGO.jpg" alt="Almacén Don Pedro" class="site-logo">
+                </a>
+            </div>
+            <div class="search-container">
+                <input type="search" id="searchInput" placeholder="Buscar entre 157 artículos..." aria-label="Buscar producto">
+            </div>
         </div>
     </header>
 
@@ -110,7 +117,8 @@
 
     <footer>
         <div class="footer-content">
-            <div class="footer-sponsor">
+            <!-- Logo Sercotec visible solo en teléfono móvil (abajo) -->
+            <div class="footer-sponsor sercotec-mobile">
                 <img src="art/LOGOSER.jpg" alt="Proyecto apoyado por SERCOTEC" class="sercotec-logo">
             </div>
             <div class="footer-info">
