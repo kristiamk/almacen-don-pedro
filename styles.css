@@ -38,6 +38,7 @@ body {
 }
 
 header {
+    position: relative;
     background: linear-gradient(135deg, var(--brand-navy) 0%, var(--sercotec-blue) 100%);
     color: var(--text-light);
     padding: 18px 20px;
@@ -45,6 +46,36 @@ header {
     border-top: 4px solid var(--sercotec-red);
     border-bottom: 4px solid var(--sercotec-red);
     box-shadow: 0 4px 20px rgba(11, 37, 69, 0.25);
+}
+
+/* Logo Sercotec arriba a la izquierda en computador */
+.sercotec-desktop {
+    position: absolute;
+    top: 18px;
+    left: 20px;
+    display: block;
+    z-index: 10;
+}
+
+.sercotec-logo-top {
+    max-height: 110px;
+    width: auto;
+    display: block;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    background-color: #ffffff;
+}
+
+/* En computador ocultamos el logo del footer */
+.sercotec-mobile {
+    display: none;
+}
+
+.header-center {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
 }
 
 .header-top {
@@ -554,25 +585,12 @@ footer {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    justify-content: space-between;
+    justify-content: center;
     gap: 16px;
 }
 
-.footer-sponsor {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.sercotec-logo {
-    max-height: 136px;
-    width: auto;
-    display: block;
-    border-radius: 6px;
-}
-
 .footer-info {
-    text-align: right;
+    text-align: center;
 }
 
 .footer-info p {
@@ -599,6 +617,26 @@ footer {
 
     header {
         padding: 14px 12px;
+    }
+
+    /* En móvil ocultamos el logo superior de Sercotec */
+    .sercotec-desktop {
+        display: none;
+    }
+
+    /* En móvil mostramos el logo en el footer */
+    .sercotec-mobile {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .sercotec-logo {
+        max-height: 116px;
+        width: auto;
+        display: block;
+        border-radius: 6px;
     }
 
     .header-top {
@@ -711,14 +749,6 @@ footer {
     .footer-content {
         flex-direction: column;
         text-align: center;
-    }
-
-    .footer-info {
-        text-align: center;
-    }
-
-    .sercotec-logo {
-        max-height: 116px;
     }
 
     .mobile-cart-bar {
